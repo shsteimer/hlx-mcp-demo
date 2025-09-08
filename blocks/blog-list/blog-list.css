@@ -67,6 +67,69 @@
   font-style: italic;
 }
 
+/* Featured post styling - hero treatment with background image */
+.blog-list .blog-list-card.featured {
+  grid-column: 1 / -1;
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 15%);
+  margin-bottom: 24px;
+}
+
+.blog-list .blog-list-card.featured:hover {
+  box-shadow: 0 12px 32px rgb(0 0 0 / 20%);
+  transform: translateY(-2px);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hide the separate image container since we're using it as background */
+.blog-list .blog-list-card.featured .blog-list-card-image {
+  display: none;
+}
+
+/* Content overlay */
+.blog-list .blog-list-card.featured .blog-list-card-body {
+  position: relative;
+  z-index: 2;
+  background: rgb(255 255 255 / 66%);
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 32px;
+  margin: 32px;
+  max-width: 50%;
+  box-shadow: 0 4px 20px rgb(0 0 0 / 10%);
+}
+
+.blog-list .blog-list-card.featured h3 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.blog-list .blog-list-card.featured p {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  color: var(--text-color);
+}
+
+.blog-list .blog-list-card.featured .blog-list-byline {
+  font-size: 1rem;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgb(0 0 0 / 10%);
+  color: var(--text-color-secondary, #666);
+}
+
 /* Pagination */
 .blog-list .blog-list-pagination {
   display: flex;
@@ -120,6 +183,33 @@
     gap: 16px;
   }
   
+  /* Featured post mobile layout */
+  .blog-list .blog-list-card.featured {
+    min-height: 300px;
+    margin-bottom: 16px;
+  }
+  
+  .blog-list .blog-list-card.featured .blog-list-card-body {
+    max-width: 90%;
+    margin: 20px;
+    padding: 24px;
+  }
+  
+  .blog-list .blog-list-card.featured h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+  
+  .blog-list .blog-list-card.featured p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  
+  .blog-list .blog-list-card.featured .blog-list-byline {
+    font-size: 0.875rem;
+    padding-top: 12px;
+  }
+  
   .blog-list .blog-list-pagination {
     flex-direction: column;
     gap: 12px;
@@ -136,10 +226,44 @@
   .blog-list > .blog-list-container {
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   }
+  
+  /* Featured post tablet adjustments */
+  .blog-list .blog-list-card.featured {
+    min-height: 450px;
+  }
+  
+  .blog-list .blog-list-card.featured .blog-list-card-body {
+    max-width: 60%;
+    margin: 40px;
+    padding: 40px;
+  }
+  
+  .blog-list .blog-list-card.featured h3 {
+    font-size: 2.25rem;
+  }
 }
 
 @media (width >= 1200px) {
   .blog-list > .blog-list-container {
     grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  }
+  
+  /* Featured post desktop adjustments */
+  .blog-list .blog-list-card.featured {
+    min-height: 500px;
+  }
+  
+  .blog-list .blog-list-card.featured .blog-list-card-body {
+    max-width: 50%;
+    margin: 48px;
+    padding: 48px;
+  }
+  
+  .blog-list .blog-list-card.featured h3 {
+    font-size: 2.5rem;
+  }
+  
+  .blog-list .blog-list-card.featured p {
+    font-size: 1.25rem;
   }
 }

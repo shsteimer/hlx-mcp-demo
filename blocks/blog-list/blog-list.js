@@ -154,8 +154,19 @@ export default async function decorate(block) {
     ul.className = 'blog-list-container';
 
     // Create cards for each post
-    blogPosts.forEach((post) => {
+    blogPosts.forEach((post, index) => {
       const card = createPostCard(post);
+
+      // Add featured class to the first post
+      if (index === 0) {
+        card.classList.add('featured');
+
+        // Set background image for featured post
+        if (post.image) {
+          card.style.backgroundImage = `url(${post.image})`;
+        }
+      }
+
       ul.appendChild(card);
     });
 

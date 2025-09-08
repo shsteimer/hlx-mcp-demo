@@ -4,7 +4,7 @@ AEM Edge Delivery + DA project to demonstrate HXL MCP and AI Driven Dev.
 ## Environments
 - Preview: https://main--hlx-mcp-demo--shsteimer.aem.page/
 - Live: https://main--hlx-mcp-demo--shsteimer.aem.live/
-- Content: 
+- Content: https://da.live/#/shsteimer/hlx-mcp-demo
 
 ## Documentation
 

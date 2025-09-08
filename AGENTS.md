@@ -1,10 +1,10 @@
 # AGENTS.md
 
-This is the AEM Edge Delivery boilerplate project - a starter template for AEM Edge Delivery Services projects. This file provides guidance for AI coding agents working on this project.
+This is an AEM Edge Delivery for demonstrating AI driven development using the Helix MCP Tools. This file provides guidance for AI coding agents working on this project.
 
 ## Project Overview
 
-This is a boilerplate project for Adobe AEM Edge Delivery Services that serves as the foundation for all AEM Edge Delivery projects. It provides the basic structure, blocks, and configuration needed to get started quickly.
+This project is based on the boilerplate project for Adobe AEM Edge Delivery Services that serves as the foundation for all AEM Edge Delivery projects. It provides the basic structure, blocks, and configuration needed to get started quickly.
 
 **Key Technologies:**
 - AEM Edge Delivery Services
@@ -91,7 +91,7 @@ export default async function decorate(block) {
 
 ### Auto-Blocking
 
-Auto-blocking is the process of creating blocks that aren't explicitly authored into the page based on patterns in the content. See the `buildAutoBlocks` function in scripts.js.
+Auto-blocking is the process of creating blocks that aren't explicitly authored into the page based on patterns in the content, generally to make authoring complex structures easier. See the `buildAutoBlocks` function in scripts.js.
 
 ### Three-Phase Page Loading
 
@@ -182,6 +182,7 @@ Pages are progressively loaded in three phases to maximize performance. This pro
 - Review [Developer Tutorial](https://www.aem.live/developer/tutorial)
 - Consult [The Anatomy of a Project](https://www.aem.live/developer/anatomy-of-a-project)
 - Consider the rules in [David's Model](https://www.aem.live/docs/davidsmodel)
+- Use the docs-search tool from hlx-mcp to find more information
 
 ## Security Considerations
 

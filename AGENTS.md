@@ -144,9 +144,9 @@ Pages are progressively loaded in three phases to maximize performance. This pro
 ## Deployment
 
 ### Environments
-- **Production Preview**: `https://main--{repo}--{owner}.aem.page/`
-- **Production Live**: `https://main--{repo}--{owner}.aem.live/`
-- **Feature Preview**: `https://{branch}--{repo}--{owner}.aem.page/`
+- **Production Preview**: `https://main--hlx-mcp-demo--shsteimer.aem.page/`
+- **Production Live**: `https://main--hlx-mcp-demo--shsteimer.aem.live/`
+- **Feature Preview**: `https://{branch}--hlx-mcp-demo--shsteimer.aem.page/`
 
 ### Publishing Process
 1. Push changes to a feature branch

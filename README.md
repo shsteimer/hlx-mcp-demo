@@ -1,9 +1,10 @@
-# Your Project's Title...
-Your project's description...
+# HLX MCD Demo
+AEM Edge Delivery + DA project to demonstrate HXL MCP and AI Driven Dev.
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--hlx-mcp-demo--shsteimer.aem.page/
+- Live: https://main--hlx-mcp-demo--shsteimer.aem.live/
+- Content: 
 
 ## Documentation
 
